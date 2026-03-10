@@ -1,0 +1,18 @@
+[
+  {
+    "id": "example1",
+    "label": "example1",
+    "type": "ssh",
+    "host": "staging.example.com",
+    "user": "root",
+    "port": 22
+  },
+  {
+    "id": "example2",
+    "label": "example2",
+    "type": "ssh",
+    "host": "192.168.61.137",
+    "user": "ruhela",
+    "port": 22
+  }
+]
